@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { profile } from "@/data/profile";
 import { SITE_URL } from "@/data/site";
 import "./globals.css";
 
@@ -55,55 +54,13 @@ export const metadata: Metadata = {
   },
 };
 
-const personJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Felipe Serejo",
-  alternateName: "Felipe Gabriel Serejo de Andrade",
-  jobTitle: "Desenvolvedor Web",
-  description,
-  url: SITE_URL,
-  image: `${SITE_URL}/avatar.jpg`,
-  sameAs: [
-    profile.links.github,
-    profile.links.linkedin,
-    profile.links.instagram,
-  ],
-  knowsAbout: [
-    "TypeScript",
-    "Next.js",
-    "React",
-    "Laravel",
-    "PHP",
-    "C#",
-    ".NET",
-    "PostgreSQL",
-    "Docker",
-    "Linux",
-  ],
-  alumniOf: {
-    "@type": "CollegeOrUniversity",
-    name: "UniFacema",
-  },
-  worksFor: [
-    { "@type": "Organization", name: "Fábrica de Software UniFacema" },
-    { "@type": "Organization", name: "SAAE Caxias" },
-  ],
-};
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
-        />
-        {children}
-      </body>
+      <body className="flex min-h-full flex-col">{children}</body>
     </html>
   );
 }

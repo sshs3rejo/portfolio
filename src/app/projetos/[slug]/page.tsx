@@ -17,6 +17,17 @@ export async function generateMetadata({
   const project = projects.find((item) => item.slug === slug);
   if (!project) return {};
 
+  const images = project.cover
+    ? [
+        {
+          url: project.cover,
+          width: 1280,
+          height: 720,
+          alt: project.title,
+        },
+      ]
+    : ["/og.png"];
+
   return {
     title: project.title,
     description: project.summary,
@@ -25,16 +36,13 @@ export async function generateMetadata({
       title: project.title,
       description: project.summary,
       url: `/projetos/${project.slug}`,
-      images: project.cover
-        ? [
-            {
-              url: project.cover,
-              width: 1280,
-              height: 720,
-              alt: project.title,
-            },
-          ]
-        : ["/og.png"],
+      images,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: project.title,
+      description: project.summary,
+      images,
     },
   };
 }

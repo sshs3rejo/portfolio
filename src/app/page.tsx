@@ -3,6 +3,43 @@ import Link from "next/link";
 import { AnimatePage } from "@/components/animate-page";
 import { ProjectMedia } from "@/components/project-media";
 import { profile, projects } from "@/data/profile";
+import { SITE_URL } from "@/data/site";
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Felipe Serejo",
+  alternateName: "Felipe Gabriel Serejo de Andrade",
+  jobTitle: "Desenvolvedor Web",
+  description: profile.bio,
+  url: SITE_URL,
+  image: `${SITE_URL}/avatar.jpg`,
+  sameAs: [
+    profile.links.github,
+    profile.links.linkedin,
+    profile.links.instagram,
+  ],
+  knowsAbout: [
+    "TypeScript",
+    "Next.js",
+    "React",
+    "Laravel",
+    "PHP",
+    "C#",
+    ".NET",
+    "PostgreSQL",
+    "Docker",
+    "Linux",
+  ],
+  alumniOf: {
+    "@type": "CollegeOrUniversity",
+    name: "UniFacema",
+  },
+  worksFor: [
+    { "@type": "Organization", name: "Fábrica de Software UniFacema" },
+    { "@type": "Organization", name: "SAAE Caxias" },
+  ],
+};
 
 function SectionLabel({ index, title }: { index: string; title: string }) {
   return (
@@ -81,6 +118,10 @@ export default function Home() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+      />
       <AnimatePage />
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-6 pt-10">
