@@ -93,9 +93,10 @@ export const projects: Project[] = [
     solution:
       "Aplicação Next.js com modelo de dados para disciplinas, tarefas e prazos, interface responsiva em Tailwind e deploy contínuo na Vercel. Foi apresentada à banca da certificação intermediária do curso.",
     highlights: [
-      "Modelo de dados pensado para disciplinas, tarefas e prazos",
-      "Interface responsiva com Tailwind",
-      "Deploy ativo na Vercel",
+      "Dashboard com filtro por categoria e busca textual",
+      "CRUD completo com controle de status (pendente/concluída)",
+      "Calendário acadêmico integrado ao semestre 2026.1",
+      "Formatador de capa ABNT que gera .docx no padrão NBR 14724:2011",
     ],
   },
   {
@@ -139,8 +140,9 @@ export const projects: Project[] = [
       "Aplicação full-stack que cadastra bancos e destinos, agenda execuções, registra status e tamanho de cada run e envia o resultado para o Google Drive via rclone.",
     highlights: [
       "Cinco entidades modeladas em Prisma",
+      "Separação entre job (intenção) e run (execução) para histórico fiel",
       "Agendamento como configuração, não script solto",
-      "Histórico de execuções com status e tamanho",
+      "Envio ao Google Drive via rclone com status e tamanho de cada run",
     ],
   },
   {
@@ -161,8 +163,9 @@ export const projects: Project[] = [
       "Aplicação C# .NET 8 com SQLite, hierarquia de classes, classes abstratas e interfaces. Diagramas de classe e caso de uso versionados em Mermaid.",
     highlights: [
       "Herança, classes abstratas e interfaces",
-      "Persistência em SQLite",
-      "Diagramas de classe e caso de uso em Mermaid",
+      "Fluxo completo: criar, confirmar, cancelar, concluir e reagendar",
+      "Consulta de disponibilidade por data, horário e número de pessoas",
+      "Persistência em SQLite e diagramas de classe/caso de uso em Mermaid",
     ],
   },
   {
@@ -182,7 +185,8 @@ export const projects: Project[] = [
       "Dez tabelas em MySQL, API REST em Node.js com Express 5 e interface web para cadastro e operação de produtos, estoque, vendas e receitas.",
     highlights: [
       "Dez tabelas com relações do domínio",
-      "Estoque por lote e validade",
+      "Estoque controlado por lote e validade, não por contador único",
+      "Preço praticado gravado no item da venda — faturamento histórico fiel",
       "Trabalho de Programação em Banco de Dados — UniFacema",
     ],
   },
@@ -202,9 +206,9 @@ export const projects: Project[] = [
     solution:
       "Canvas 2D com loop de animação, sistema de telas (start, game, gameover), partículas, projéteis e recorde salvo no navegador. Cerca de 25 funções em JavaScript puro.",
     highlights: [
-      "Canvas 2D sem framework",
-      "Sistema de telas e loop de jogo",
-      "Recorde persistido no navegador",
+      "Canvas 2D sem framework, com sistema de partículas",
+      "Sistema de telas e loop de jogo com HUD de tempo e score",
+      "Recorde persistido no localStorage",
     ],
   },
 ];

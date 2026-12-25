@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { AnimatePage } from "@/components/animate-page";
 import { ProjectMedia } from "@/components/project-media";
 import { profile, projects } from "@/data/profile";
 import { SITE_URL } from "@/data/site";
@@ -122,7 +121,6 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
       />
-      <AnimatePage />
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-6 pt-10">
         <section className="grid gap-10 py-14 lg:grid-cols-[1.3fr_0.7fr] lg:items-center lg:py-20">
@@ -167,6 +165,14 @@ export default function Home() {
                 className="inline-flex min-h-11 items-center font-mono text-[11px] uppercase tracking-[0.16em] text-neutral-400 transition hover:text-neutral-200"
               >
                 links e contato
+              </a>
+              <a
+                href="/curriculo-felipe-serejo.pdf"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex min-h-11 items-center font-mono text-[11px] uppercase tracking-[0.16em] text-neutral-400 transition hover:text-neutral-200"
+              >
+                currículo (pdf) ↗
               </a>
             </div>
 
@@ -478,6 +484,14 @@ export default function Home() {
               className="inline-flex min-h-11 items-center transition hover:text-neutral-200"
             >
               Instagram
+            </a>
+            <a
+              href="/curriculo-felipe-serejo.pdf"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex min-h-11 items-center transition hover:text-neutral-200"
+            >
+              Currículo
             </a>
           </div>
         </section>
