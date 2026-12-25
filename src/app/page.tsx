@@ -43,7 +43,7 @@ const personJsonLd = {
 
 function SectionLabel({ index, title }: { index: string; title: string }) {
   return (
-    <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-neutral-500">
+    <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-neutral-400">
       <span className="text-accent">{index}</span>
       <span>{title}</span>
       <span className="h-px flex-1 bg-[#30363D]" />
@@ -158,13 +158,13 @@ export default function Home() {
             <div data-hero className="mt-7 flex flex-wrap items-center gap-4">
               <a
                 href="#projetos"
-                className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-mono text-xs text-[#04121f] transition hover:bg-[#7bb8ff]"
+                className="inline-flex min-h-11 items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-mono text-xs text-[#04121f] transition hover:bg-[#7bb8ff]"
               >
                 ver projetos <span>↓</span>
               </a>
               <a
                 href="#links"
-                className="font-mono text-[11px] uppercase tracking-[0.16em] text-neutral-500 transition hover:text-neutral-200"
+                className="inline-flex min-h-11 items-center font-mono text-[11px] uppercase tracking-[0.16em] text-neutral-400 transition hover:text-neutral-200"
               >
                 links e contato
               </a>
@@ -172,7 +172,7 @@ export default function Home() {
 
             <dl data-hero className="mt-8 grid grid-cols-2 gap-4 border-t border-[#30363D] pt-6 sm:grid-cols-4">
               <div>
-                <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-600">
+                <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-400">
                   local
                 </dt>
                 <dd className="mt-1 font-mono text-xs text-neutral-300">
@@ -180,7 +180,7 @@ export default function Home() {
                 </dd>
               </div>
               <div>
-                <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-600">
+                <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-400">
                   formação
                 </dt>
                 <dd className="mt-1 font-mono text-xs text-neutral-300">
@@ -188,7 +188,7 @@ export default function Home() {
                 </dd>
               </div>
               <div>
-                <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-600">
+                <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-400">
                   fábrica
                 </dt>
                 <dd className="mt-1 font-mono text-xs text-neutral-300">
@@ -196,7 +196,7 @@ export default function Home() {
                 </dd>
               </div>
               <div>
-                <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-600">
+                <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-400">
                   saae
                 </dt>
                 <dd className="mt-1 font-mono text-xs text-neutral-300">
@@ -254,14 +254,14 @@ export default function Home() {
                   />
                 </span>
                 <span className="min-w-0">
-                  <span className="block font-mono text-[10px] uppercase tracking-[0.16em] text-neutral-500">
+                  <span className="block font-mono text-[10px] uppercase tracking-[0.16em] text-neutral-400">
                     {link.label}
                   </span>
                   <span className="block truncate font-mono text-xs text-neutral-200">
                     {link.handle}
                   </span>
                 </span>
-                <span className="ml-auto text-neutral-600 transition group-hover:text-accent">
+                <span className="ml-auto text-neutral-400 transition group-hover:text-accent">
                   ↗
                 </span>
               </a>
@@ -324,7 +324,7 @@ export default function Home() {
                       <span className="rounded-full border border-accent/30 bg-accent/10 px-2 py-0.5 font-mono text-[9px] uppercase tracking-[0.14em] text-accent">
                         {project.status}
                       </span>
-                      <span className="font-mono text-[10px] text-neutral-600">
+                      <span className="font-mono text-[10px] text-neutral-400">
                         {project.year}
                       </span>
                     </div>
@@ -338,14 +338,14 @@ export default function Home() {
                       {project.tags.map((tag) => (
                         <span
                           key={tag}
-                          className="rounded border border-[#30363D] px-1.5 py-0.5 font-mono text-[10px] text-neutral-500"
+                          className="rounded border border-[#30363D] px-1.5 py-0.5 font-mono text-[10px] text-neutral-400"
                         >
                           {tag}
                         </span>
                       ))}
                     </div>
-                    <p className="mt-4 font-mono text-[11px] text-neutral-500 transition group-hover:text-accent">
-                      ver caso ↗
+                    <p className="mt-4 font-mono text-[11px] text-neutral-400 transition group-hover:text-accent">
+                      ver caso →
                     </p>
                   </div>
                 </Link>
@@ -366,7 +366,7 @@ export default function Home() {
                 key={project.slug}
                 className="grid gap-3 py-6 md:grid-cols-[40px_1fr_auto] md:items-start"
               >
-                <span className="font-mono text-xs text-neutral-600">
+                <span className="font-mono text-xs text-neutral-400">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <div>
@@ -374,7 +374,7 @@ export default function Home() {
                     <h3 className="font-mono text-sm text-neutral-100">
                       {project.title}
                     </h3>
-                    <span className="rounded border border-[#30363D] px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-[0.14em] text-neutral-500">
+                    <span className="rounded border border-[#30363D] px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-[0.14em] text-neutral-400">
                       {project.status}
                     </span>
                   </div>
@@ -385,7 +385,7 @@ export default function Home() {
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="rounded border border-[#30363D] px-1.5 py-0.5 font-mono text-[10px] text-neutral-500"
+                        className="rounded border border-[#30363D] px-1.5 py-0.5 font-mono text-[10px] text-neutral-400"
                       >
                         {tag}
                       </span>
@@ -394,9 +394,9 @@ export default function Home() {
                 </div>
                 <Link
                   href={`/projetos/${project.slug}`}
-                  className="font-mono text-[11px] text-neutral-500 transition hover:text-accent"
+                  className="inline-flex min-h-11 items-center font-mono text-[11px] text-neutral-400 transition hover:text-accent"
                 >
-                  ver caso ↗
+                  ver caso →
                 </Link>
               </div>
             ))}
@@ -419,7 +419,7 @@ export default function Home() {
                 key={item.org}
                 className="grid gap-2 py-6 md:grid-cols-[160px_1fr] md:gap-6"
               >
-                <p className="font-mono text-[11px] text-neutral-600">
+                <p className="font-mono text-[11px] text-neutral-400">
                   {item.period}
                 </p>
                 <div>
@@ -436,7 +436,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <p className="mt-6 font-mono text-[11px] text-neutral-500">
+          <p className="mt-6 font-mono text-[11px] text-neutral-400">
             {profile.education.course} · {profile.education.school} ·{" "}
             {profile.education.period}
           </p>
@@ -450,16 +450,16 @@ export default function Home() {
           </p>
           <a
             href={profile.links.email}
-            className="mt-4 inline-block break-all font-mono text-lg text-accent transition hover:text-[#7bb8ff] sm:text-xl"
+            className="mt-4 inline-flex min-h-11 items-center break-all font-mono text-lg text-accent transition hover:text-[#7bb8ff] sm:text-xl"
           >
             {profile.email}
           </a>
-          <div className="mt-8 flex flex-wrap gap-5 font-mono text-[11px] uppercase tracking-[0.16em] text-neutral-500">
+          <div className="mt-8 flex flex-wrap gap-5 font-mono text-[11px] uppercase tracking-[0.16em] text-neutral-400">
             <a
               href={profile.links.github}
               target="_blank"
               rel="noreferrer"
-              className="transition hover:text-neutral-200"
+              className="inline-flex min-h-11 items-center transition hover:text-neutral-200"
             >
               GitHub
             </a>
@@ -467,7 +467,7 @@ export default function Home() {
               href={profile.links.linkedin}
               target="_blank"
               rel="noreferrer"
-              className="transition hover:text-neutral-200"
+              className="inline-flex min-h-11 items-center transition hover:text-neutral-200"
             >
               LinkedIn
             </a>
@@ -475,7 +475,7 @@ export default function Home() {
               href={profile.links.instagram}
               target="_blank"
               rel="noreferrer"
-              className="transition hover:text-neutral-200"
+              className="inline-flex min-h-11 items-center transition hover:text-neutral-200"
             >
               Instagram
             </a>
@@ -484,7 +484,7 @@ export default function Home() {
       </main>
 
       <footer className="border-t border-[#30363D]">
-        <div className="mx-auto flex max-w-5xl flex-col gap-2 px-6 py-8 font-mono text-[10px] text-neutral-600 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mx-auto flex max-w-5xl flex-col gap-2 px-6 py-8 font-mono text-[10px] text-neutral-400 sm:flex-row sm:items-center sm:justify-between">
           <p>© {profile.fullName}</p>
           <p>feito com Next.js e Tailwind</p>
         </div>

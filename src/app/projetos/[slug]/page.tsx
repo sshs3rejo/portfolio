@@ -64,16 +64,16 @@ export default async function ProjectPage({
         <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-5">
           <Link
             href="/"
-            className="font-mono text-sm text-neutral-200 transition hover:text-accent"
+            className="inline-flex min-h-11 items-center font-mono text-sm text-neutral-200 transition hover:text-accent"
           >
             <span className="text-accent">←</span> felipe
-            <span className="text-neutral-500">.</span>serejo
+            <span className="text-neutral-400">.</span>serejo
           </Link>
           <a
             href={profile.links.github}
             target="_blank"
             rel="noreferrer"
-            className="font-mono text-[11px] uppercase tracking-[0.18em] text-neutral-500 transition hover:text-neutral-200"
+            className="inline-flex min-h-11 items-center font-mono text-[11px] uppercase tracking-[0.18em] text-neutral-400 transition hover:text-neutral-200"
           >
             github ↗
           </a>
@@ -81,7 +81,7 @@ export default async function ProjectPage({
       </header>
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-6 py-12">
-        <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-neutral-600">
+        <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-neutral-400">
           projeto {String(index + 1).padStart(2, "0")} /{" "}
           {String(projects.length).padStart(2, "0")} · {project.year} ·{" "}
           {project.status}
@@ -97,7 +97,7 @@ export default async function ProjectPage({
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="rounded border border-[#30363D] px-2 py-1 font-mono text-[10px] text-neutral-500"
+              className="rounded border border-[#30363D] px-2 py-1 font-mono text-[10px] text-neutral-400"
             >
               {tag}
             </span>
@@ -110,7 +110,7 @@ export default async function ProjectPage({
               href={project.demo}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-accent/50 bg-accent/10 px-4 py-2 font-mono text-xs text-accent transition hover:bg-accent/20"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-accent/50 bg-accent/10 px-4 py-2 font-mono text-xs text-accent transition hover:bg-accent/20"
             >
               {project.demoLabel ?? "ver demo"} ↗
             </a>
@@ -120,7 +120,7 @@ export default async function ProjectPage({
               href={project.repo}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-[#30363D] bg-[#161B22] px-4 py-2 font-mono text-xs text-neutral-300 transition hover:border-accent/50"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#30363D] bg-[#161B22] px-4 py-2 font-mono text-xs text-neutral-300 transition hover:border-accent/50"
             >
               código ↗
             </a>
@@ -128,7 +128,7 @@ export default async function ProjectPage({
         </div>
 
         {!project.demo && !project.repo && (
-          <p className="mt-4 font-mono text-[11px] text-neutral-500">
+          <p className="mt-4 font-mono text-[11px] text-neutral-400">
             projeto de cliente · código não público
           </p>
         )}
@@ -138,23 +138,23 @@ export default async function ProjectPage({
         </div>
 
         <div className="mt-12 grid gap-10 md:grid-cols-[160px_1fr]">
-          <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-600">
+          <h2 className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-400">
             contexto
-          </div>
+          </h2>
           <p className="max-w-2xl text-[15px] leading-relaxed text-neutral-300">
             {project.context}
           </p>
 
-          <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-600">
+          <h2 className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-400">
             solução
-          </div>
+          </h2>
           <p className="max-w-2xl text-[15px] leading-relaxed text-neutral-300">
             {project.solution}
           </p>
 
-          <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-600">
+          <h2 className="font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-400">
             destaques
-          </div>
+          </h2>
           <ul className="max-w-2xl space-y-2">
             {project.highlights.map((item) => (
               <li
@@ -171,7 +171,7 @@ export default async function ProjectPage({
         <div className="mt-14 border-t border-[#30363D] pt-6">
           <Link
             href="/#projetos"
-            className="font-mono text-[11px] uppercase tracking-[0.18em] text-neutral-500 transition hover:text-neutral-200"
+            className="inline-flex min-h-11 items-center font-mono text-[11px] uppercase tracking-[0.18em] text-neutral-400 transition hover:text-neutral-200"
           >
             ← todos os projetos
           </Link>
